@@ -1,0 +1,18 @@
+{
+  "protocol": "nsdeploy-link/v1",
+  "exports": [
+    {
+      "network": "kashi_tiffin_agent",
+      "front_man": "kashi_tiffin_assistant",
+      "aliases": [
+        "kashi_tiffin_agent",
+        "kashi_tiffin_assistant"
+      ],
+      "url": "kashi_tiffin_agent"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}
